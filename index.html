@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="bg-green-200">
+      <nav class="max-w-[1240px] py-4 px-6 mx-auto">
+        <div class="flex justify-between item-center">
+          <div><a href=""><h1 class="text-5xl font-extrabold text-stone-500">A.W</h1></a></div>
+          <div class="font-bold text-lg hidden md:flex gap-6 text-stone-500">
+            <a href="" class="">Product</a>
+            <a href="">Contact</a>
+            <a href="">Shop Now</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main class="main">
+      <div class="bg-green-200 py-6">
+        <section class="section1 max-w-[1240px] py-4 px-6 mx-auto">
+          <div>
+            <h1 class="text-center font-extrabold text-black text-5xl">
+              ADVANCE WEARS
+            </h1>
+          </div>
+          <div>
+            <h4 class="text-center font-bold text-stone-500 mt-5">
+              Lorem ipsum, dolor sit amet consectetur adipisicing elit. Mollitia
+              iure perferendis quisquam, fuga,<br />
+              commodi consequatur, iste adipisci recusandae sed <br />
+              accusamus vitae odio. Facere tempora atque assumenda, quaerat quas
+              sapiente exercitationem.
+            </h4>
+          </div>
+        </section>
+
+        <section class="section2">
+          <form id="form">
+            <input
+              type="text"
+              id="search"
+              class="search border-0 bg-white p-2 rounded-md w-full max-w-[600px] block mx-auto my-2 text-black"
+              placeholder="Search product"
+            />
+          </form>
+        </section>
+      </div>
+      <div class="empty py-4 px-6 text-center text-red-400">
+        <h3>product not available at the moment</h3>
+      </div>
+      <section class="section3 py-4 px-6 flex justify-center item-center flex-wrap gap-6"></section>
+    </main>
+    <footer class="bg-green-200 py-4 px-6 text-center">
+       <h2>All Right Reserve ©<span></span></h2>
+       
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
